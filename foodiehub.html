@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FoodieHub</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff5f5;
+        }
+
+        /* Header and Navigation */
+        header {
+            background-color: #1f2937;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #ff5575;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #ff5575;
+        }
+
+        .order {
+            background-color: #ed1745;
+            color: white;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(100deg, #ed1745, #ff6b15);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        .hero h1 {
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 14px;
+        }
+
+        .hero button {
+            background-color: white;
+            color: #ed1745;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        /* Menu Section */
+        .menu {
+            padding: 15px 20px;
+            text-align: center;
+        }
+
+        .menu h2 {
+            color: #1f2937;
+        }
+
+        .items {
+            display: flex;
+            gap: 15px;
+        }
+
+        .card {
+            flex: 1;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: left;
+            box-shadow: 0 3px 8px lightgray;
+        }
+
+        .food-image {
+            height: 90px;
+        }
+
+        .burger {
+            background: linear-gradient(120deg, #ffbd20, #ff8515);
+        }
+
+        .pizza {
+            background: linear-gradient(120deg, #f66b70, #bd2025);
+        }
+
+        .pasta {
+            background: linear-gradient(120deg, #ffe58a, #df8a12);
+        }
+
+        .details {
+            padding: 10px;
+        }
+
+        .details h3 {
+            font-size: 14px;
+            margin: 0;
+            color: #374151;
+        }
+
+        .details p {
+            font-size: 11px;
+            color: gray;
+        }
+
+        .price {
+            color: #ed1745;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price button {
+            background-color: #ed1745;
+            color: white;
+            border: none;
+            border-radius: 15px;
+            padding: 5px 12px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1f2937;
+            color: white;
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            font-size: 12px;
+        }
+
+        footer h4 {
+            color: #ff5575;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <div class="logo">FoodieHub</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">Offers</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <button class="order">Order Now</button>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Hot, Fresh and Fast</h1>
+
+        <p>Delicious meals delivered to your door in 30 minutes.</p>
+
+        <button>View Menu</button>
+
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu">
+
+        <h2>Our Menu</h2>
+
+        <div class="items">
+
+            <!-- Burger -->
+            <div class="card">
+
+                <div class="food-image burger"></div>
+
+                <div class="details">
+                    <h3>Veg Burger</h3>
+
+                    <p>Freshly prepared and served hot.</p>
+
+                    <div class="price">
+                        ₹149
+                        <button>Add</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Pizza -->
+            <div class="card">
+
+                <div class="food-image pizza"></div>
+
+                <div class="details">
+                    <h3>Margherita Pizza</h3>
+
+                    <p>Freshly prepared and served hot.</p>
+
+                    <div class="price">
+                        ₹299
+                        <button>Add</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Pasta -->
+            <div class="card">
+
+                <div class="food-image pasta"></div>
+
+                <div class="details">
+                    <h3>Pasta Alfredo</h3>
+
+                    <p>Freshly prepared and served hot.</p>
+
+                    <div class="price">
+                        ₹249
+                        <button>Add</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <div>
+            <h4>Opening Hours</h4>
+            <p>Mon – Fri &nbsp;&nbsp; 10 AM – 10 PM</p>
+            <p>Sat – Sun &nbsp;&nbsp; 9 AM – 11 PM</p>
+        </div>
+
+        <div>
+            <h4>Today's Specials</h4>
+            <p>1. Paneer Wrap</p>
+            <p>2. Cheese Fries</p>
+            <p>3. Cold Coffee</p>
+        </div>
+
+        <div>
+            <h4>Contact</h4>
+            <p>12 Main Road, Hyderabad</p>
+            <p>+91 91234 56789</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
+

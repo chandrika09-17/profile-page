@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Page</title>
+
+    <style>
+
+        .main-container {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            width: 100%;
+            margin: 10px;
+        }
+
+        .left-container {
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+            padding: 10px;
+        }
+
+        .right-container {
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+            padding: 10px;
+        }
+
+        .video-container {
+            display: flex;
+            flex-direction: column;
+            width: 480px;
+        }
+
+        video {
+            width: 480px;
+            height: 240px;
+            background-color: #1e3a8a;
+            border-radius: 8px;
+        }
+
+        audio {
+            width: 100%;
+        }
+
+        figure {
+            margin: 0px;
+        }
+
+        img {
+            width: 100%;
+            height: 120px;
+            border-radius: 5px;
+        }
+
+        iframe {
+            width: 420px;
+            height: 220px;
+            border: 1px solid lightgray;
+            border-radius: 5px;
+        }
+
+        figcaption {
+            font-size: 12px;
+            color: gray;
+            font-style: italic;
+            margin-top: 5px;
+        }
+
+        h3 {
+            color: #1e293b;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <div class="left-container">
+
+            <h3>Learn Web Design</h3>
+
+            <div class="video-container">
+
+                <video controls poster="https://cdn.pixabay.com/photo/2019/05/06/23/29/spring-4184594_1280.jpg
+                ">
+
+                    <source src="lecture.mp4" type="video/mp4">
+
+                    <source src="lecture.webm" type="video/webm">
+
+                    Your browser does not support video.
+
+                </video>
+
+                <figcaption>
+                    Lecture 1: Introduction to HTML
+                </figcaption>
+
+            </div>
+
+            <h3>Podcast: Episode 12</h3>
+
+            <audio controls>
+
+                <source src="podcast.mp3" type="audio/mpeg">
+
+                <source src="podcast.ogg" type="audio/ogg">
+
+                Your browser does not support audio.
+
+            </audio>
+
+        </div>
+
+        <div class="right-container">
+
+            <h3>Our Campus</h3>
+
+            <figure>
+
+                <img src="campus.jpg" alt="Green Valley Campus">
+
+                <figcaption>
+                    Main block of the Green Valley campus.
+                </figcaption>
+
+            </figure>
+
+            <h3>Find Us</h3>
+
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=78.35%2C17.35%2C78.45%2C17.45&layer=mapnik"
+                title="Campus Map">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

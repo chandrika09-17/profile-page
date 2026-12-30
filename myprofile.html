@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: white;
+        }
+
+        
+        .sidebar {
+            width: 230px;
+            height: 100%;
+            position: fixed;
+            background-color: rgb(228, 154, 166);
+            color: white;
+            text-align: center;
+            padding-top: 30px;
+        }
+
+        .sidebar img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid rgb(236, 194, 117);
+        }
+
+        .sidebar h2 {
+            color: black;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            padding: 15px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        .sidebar a:hover {
+            background-color: black;
+        }
+
+        /* Main Content */
+        .main {
+            margin-left: 230px;
+            padding: 30px;
+        }
+
+        .profile {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h1 {
+            color: #2c3e50;
+        }
+
+        h2 {
+            color: #3498db;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .section {
+            margin-top: 30px;
+        }
+       footer {
+            background-color: white;
+            color: black;
+            text-align: center;
+            padding: 12px;
+            margin-top: 30px;
+        }
+       
+
+    </style>
+</head>
+
+<body>
+
+    
+    <div class="sidebar">
+
+        <img src="https://cdn.pixabay.com/photo/2024/11/30/02/38/anime-9233911_1280.jpg" alt="My Photo">
+
+        <h2>Chandrika</h2>
+        <p style="color:black;">B.Tech Student</p>
+
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#skills">My Skills</a>
+        <a href="#hobbies">My Hobbies</a>
+        <a href="#contact">Contact</a>
+
+    </div>
+
+    
+    <div class="main">
+
+        <div class="profile" id="home">
+
+            <h1>Welcome to My Profile</h1>
+
+            <p>
+                Hello! Welcome to my personal profile page.
+                I am a Computer Science Engineering student
+                interested in programming and technology.
+            </p>
+
+            <hr>
+
+            <div class="section" id="about">
+
+                <h2>About Me</h2>
+
+                <p><b>Name:</b> C.Chandrika</p>
+                <p><b>College:</b> KLH University</p>
+                <p><b>Branch:</b> Computer Science Engineering</p>
+                <p><b>Year:</b> 1st Year</p>
+
+            </div>
+
+            <div class="section" id="skills">
+
+                <h2>My Skills</h2>
+
+                <p>Java</p>
+                <p>HTML</p>
+                <p>CSS</p>
+                <p>Basic Programming</p>
+
+            </div>
+
+            <div class="section" id="hobbies">
+
+                <h2>My Hobbies</h2>
+
+                <p>Listening to Music</p>
+                <p>Learning New Things</p>
+                <p>Coding</p>
+
+            </div>
+
+            <div class="section" id="contact">
+
+                <h2>Contact Details</h2>
+
+                <p><b>Email:</b> charlagudem.chandrika@gmail.com</p>
+
+            </div>
+
+            <footer>
+                Thank you for visiting my profile!
+            </footer>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

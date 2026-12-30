@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+
+    <style>
+
+        body {
+            margin: 0px;
+            font-family: Arial, sans-serif;
+        }
+
+        .main-container {
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            height: 100vh;
+            background-color: #f1f5f9;
+        }
+
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            width: 120px;
+            background-color: #1e293b;
+            color: white;
+            padding: 10px;
+        }
+
+        .sidebar h3 {
+            color: #38bdf8;
+        }
+
+        .sidebar a {
+            color: #cbd5e1;
+            text-decoration: none;
+            padding: 10px;
+            font-size: 13px;
+        }
+
+        .sidebar a:hover {
+            background-color: #2563eb;
+        }
+
+        .right-container {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .navbar {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            background-color: white;
+            padding: 10px;
+        }
+
+        .search {
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+            align-items: center;
+        }
+
+        input {
+            width: 80px;
+            padding: 5px;
+            border: 1px solid #dbe3ee;
+            border-radius: 15px;
+        }
+
+        .circle {
+            height: 20px;
+            width: 20px;
+            background-color: #2563eb;
+            border-radius: 50%;
+        }
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            padding: 12px;
+        }
+
+        .card-main {
+            display: flex;
+            flex-direction: row;
+            gap: 10px;
+        }
+
+        .card-container {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            background-color: white;
+            border-radius: 8px;
+            padding: 10px;
+            box-shadow: 2px 2px 5px lightgray;
+            border-top: 3px solid #2563eb;
+        }
+
+        .card-container p {
+            color: #64748b;
+            font-size: 10px;
+            margin: 3px;
+        }
+
+        .card-container h3 {
+            margin: 3px;
+            color: #1e293b;
+        }
+
+        .card2 {
+            border-top: 3px solid #16a34a;
+        }
+
+        .card3 {
+            border-top: 3px solid orange;
+        }
+
+        .card4 {
+            border-top: 3px solid red;
+        }
+
+        .orders {
+            display: flex;
+            flex-direction: column;
+            background-color: white;
+            border-radius: 8px;
+            padding: 10px;
+            margin-top: 12px;
+        }
+
+        .orders h4 {
+            margin: 5px;
+        }
+
+        .order-row {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 10px;
+        }
+
+        .status {
+            color: #64748b;
+        }
+
+        .price {
+            font-weight: bold;
+        }
+
+        .footer {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            background-color: #e2e8f0;
+            padding: 8px;
+            font-size: 10px;
+            color: #64748b;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <div class="sidebar">
+
+            <h3>ShopAdmin</h3>
+
+            <a href="#dashboard">Dashboard</a>
+            <a href="#orders">Orders</a>
+            <a href="#customers">Customers</a>
+            <a href="#reports">Reports</a>
+            <a href="#settings">Settings</a>
+
+        </div>
+
+        <div class="right-container">
+
+            <div class="navbar">
+
+                <b>Dashboard</b>
+
+                <div class="search">
+
+                    <input type="text" placeholder="Search...">
+
+                    <div class="circle"></div>
+
+                </div>
+
+            </div>
+
+            <div class="content">
+
+                <div class="card-main">
+
+                    <div class="card-container">
+
+                        <p>Total Sales</p>
+                        <h3>₹84,500</h3>
+
+                    </div>
+
+                    <div class="card-container card2">
+
+                        <p>Orders</p>
+                        <h3>312</h3>
+
+                    </div>
+
+                    <div class="card-container card3">
+
+                        <p>Customers</p>
+                        <h3>1,208</h3>
+
+                    </div>
+
+                    <div class="card-container card4">
+
+                        <p>Returns</p>
+                        <h3>14</h3>
+
+                    </div>
+
+                </div>
+
+                <div class="orders">
+
+                    <h4>Recent Orders</h4>
+
+                    <div class="order-row">
+
+                        <span>#1021 Asha K.</span>
+                        <span class="status">Shipped</span>
+                        <span class="price">₹1,250</span>
+
+                    </div>
+
+                    <div class="order-row">
+
+                        <span>#1022 Ravi T.</span>
+                        <span class="status">Pending</span>
+                        <span class="price">₹890</span>
+
+                    </div>
+
+                    <div class="order-row">
+
+                        <span>#1023 Meena S.</span>
+                        <span class="status">Delivered</span>
+                        <span class="price">₹2,300</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer">
+
+                © 2026 ShopAdmin - Footer stays at the bottom
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

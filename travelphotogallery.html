@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Memories</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #172033;
+            margin-bottom: 5px;
+        }
+
+        p {
+            text-align: center;
+            color: gray;
+            margin-top: 5px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 130px;
+            gap: 12px;
+            max-width: 900px;
+            margin: 20px auto;
+        }
+
+        .item {
+            border-radius: 10px;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            align-items: end;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .mountains {
+            grid-column: span 2;
+            grid-row: span 2;
+            background: linear-gradient(135deg, #29b6e8, #20458f);
+        }
+
+        .beach {
+            background: linear-gradient(135deg, #ffe58a, #16a9d5);
+        }
+
+        .forest {
+            background: linear-gradient(135deg, #42d982, #126037);
+        }
+
+        .sunset {
+            grid-column: span 2;
+            background: linear-gradient(135deg, #ff7515, #c50055);
+        }
+
+        .desert {
+            background: linear-gradient(135deg, #ffce45, #b95b0b);
+        }
+
+        .lake {
+            background: linear-gradient(135deg, #5de1eb, #16847e);
+        }
+
+        .oldfort {
+            grid-column: span 2;
+            background: linear-gradient(135deg, #aaa5a1, #45413f);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Travel Memories</h1>
+    <p>Moments from our 2026 trips</p>
+
+    <div class="gallery">
+
+        <div class="item mountains">1 Mountains</div>
+
+        <div class="item beach">2 Beach</div>
+
+        <div class="item forest">3 Forest</div>
+
+        <div class="item sunset">4 Sunset</div>
+
+        <div class="item desert">5 Desert</div>
+
+        <div class="item lake">6 Lake</div>
+
+        <div class="item oldfort">7 Old Fort</div>
+
+    </div>
+
+</body>
+</html>

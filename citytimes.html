@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Times</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #10172b;
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px;
+        }
+
+        .container {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        main {
+            width: 70%;
+            background-color: white;
+            padding: 10px;
+        }
+
+        article {
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+
+        figure {
+            margin: 10px 0;
+            background: linear-gradient(to right, #5799ed, #254b9c);
+            color: white;
+            text-align: center;
+            padding: 40px;
+            border-radius: 5px;
+        }
+
+        figcaption {
+            color: gray;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        section {
+            background-color: white;
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        aside {
+            width: 30%;
+            background-color: #fff9c4;
+            padding: 10px;
+        }
+
+        footer {
+            background-color: #e1e5ed;
+            text-align: center;
+            padding: 20px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>City Times</h2>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">World</a>
+            <a href="#">Sports</a>
+            <a href="#">Tech</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <main>
+
+            <article>
+                <h2>Metro Line 3 Opens to the Public</h2>
+
+                <p>
+                    By Staff Reporter -
+                    <time datetime="2026-11-26">26 Nov 2026</time>
+                </p>
+
+                <figure>
+                    Photo: Hitech City station
+
+                    <figcaption>
+                        The new station on opening day.
+                    </figcaption>
+                </figure>
+
+                <p>
+                    Thousands of commuters took the first ride
+                    on the 28 km line, which is expected to cut
+                    travel time across the city by nearly forty minutes.
+                </p>
+
+            </article>
+
+            <section>
+                <h3>Related Stories</h3>
+
+                <ul>
+                    <li>New bus routes announced</li>
+                    <li>Parking rules near stations</li>
+                </ul>
+            </section>
+
+        </main>
+
+        <aside>
+            <h3>Trending</h3>
+
+            <ol>
+                <li>Cricket finals</li>
+                <li>Budget 2027</li>
+                <li>Weather alert</li>
+            </ol>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>
+            &copy; 2026 City Times -
+            About - Contact
+        </p>
+    </footer>
+
+</body>
+</html>
